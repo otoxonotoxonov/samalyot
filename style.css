@@ -1,0 +1,93 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+
+.container {
+  position: relative;
+  width: 100%;
+}
+
+img {
+  width: 100%;
+  height: 700px;
+}
+
+.soz {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  /* transform: translate(-50%, -50%); */
+  font-size: 22px;
+  color: white;
+}
+
+button {
+  position: absolute;
+  background-color: #f65a74;
+  right: 10px;
+  top: 10px;
+  width: 50px;
+  height: 25px;
+  border: none;
+  border-radius: 15px;
+  color: white;
+}
+
+h3 {
+  position: absolute;
+  top: 51%;
+  left: 45%;
+  font-size: 18px;
+}
+
+.pictures {
+  position: absolute;
+  font-size: 35px;
+  top: 65%;
+  left: 40%;
+}
+
+.chiziq {
+  position: absolute;
+  background-color: #d21d3b;
+  width: 110px;
+  height: 4px;
+  top: 58%;
+  left: 49%;
+}
+
+.tugma {
+  position: absolute;
+  width: 75px;
+  height: 32px;
+  top: 75%;
+  left: 50%;
+}
+
+.one {
+  position: absolute;
+  text-decoration: none;
+  top: 20px;
+  left: 1050px;
+  color: white;
+  font-size: 16px;
+}
+
+.two {
+  position: absolute;
+  text-decoration: none;
+  top: 20px;
+  left: 1150px;
+  color: white;
+  font-size: 16px;
+}
+
+.theree {
+  position: absolute;
+  text-decoration: none;
+  top: 20px;
+  left: 1250px;
+  color: white;
+  font-size: 16px;
+}
